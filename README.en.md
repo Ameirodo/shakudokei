@@ -94,14 +94,14 @@ Please use [Issues](../../issues). Before you attach a picture or a log, check t
 
 ## Acknowledgements
 
-I could make Shakudokei thanks to what these people have shared. Thank you so much.
+I could not have made Shakudokei on my own. It exists because these people generously shared what they had worked out. Thank you, thank you, thank you!
 
-- **Sakana AI** — publishing [SakanaCode](https://github.com/SakanaAI/SakanaCode) was a huge help. It showed me how Sakana AI usage can be read.
-- **wassim-azi** — your write-up of Antigravity's `agy usage` command in [agy-powerline](https://github.com/wassim-azi/agy-powerline/issues/328) really helped me.
-- **gusto03** — I am grateful for your detailed report in [agent-guild](https://github.com/oddessentials/agent-guild/issues/320). It made clear how Antigravity returns its usage figures.
-- **steipete** — I was so glad to find the notes you keep in [CodexBar](https://github.com/steipete/CodexBar). They taught me how Antigravity and Sakana AI usage works.
+- **Sakana AI** — publishing [SakanaCode](https://github.com/SakanaAI/SakanaCode) was a huge help! It showed me how the usage can be read. When my own numbers appeared on the screen, I went "Ohh!"
+- **wassim-azi** — thank you for writing up Antigravity's `agy usage` command in [agy-powerline](https://github.com/wassim-azi/agy-powerline/issues/328). "There's something that handy?!" It made my day.
+- **gusto03** — your report in [agent-guild](https://github.com/oddessentials/agent-guild/issues/320) helped me so much. I am in awe that someone looked into Antigravity's usage figures in such detail and wrote it all down.
+- **steipete** — [CodexBar](https://github.com/steipete/CodexBar) was showing AI usage long before my little panel. You even keep careful notes on how it works, and I learned a lot from them.
 
-Because people like you share what you find out, I was able to build the tool I wanted.
+Thanks to you all, I have the tool I wanted. Every time I glance at the edge of my screen, it makes me a little happy.
 
 ## License
 

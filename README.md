@@ -102,14 +102,14 @@ Antigravity と Sakana AI は、ほかのアプリから自動で読んでよい
 
 ## 謝辞
 
-尺時計は、次の方々が公開してくださったもののおかげで作れました。本当にありがとうございます。
+尺時計は、私ひとりでは作れませんでした。調べたことを惜しまず公開してくださった方々のおかげです。本当に、本当にありがとうございます！
 
-- **Sakana AI** — [SakanaCode](https://github.com/SakanaAI/SakanaCode) を公開してくださって、本当に助かりました。Sakana AI の使用量をどう読み取ればいいのか、これのおかげで分かりました。
-- **wassim-azi さん** — [agy-powerline](https://github.com/wassim-azi/agy-powerline/issues/328) に、Antigravity の `agy usage` の使い方をまとめてくださっていて、とても助かりました。
-- **gusto03 さん** — [agent-guild](https://github.com/oddessentials/agent-guild/issues/320) への報告がとても詳しくて、ありがたかったです。Antigravity が使用量をどんな形で返すのか、よく分かりました。
-- **steipete さん** — [CodexBar](https://github.com/steipete/CodexBar) に説明まで残してくださっていて、うれしかったです。Antigravity と Sakana AI の使用量のしくみを、ここで学びました。
+- **Sakana AI** — [SakanaCode](https://github.com/SakanaAI/SakanaCode) を公開してくださって、ものすごく助かりました！ おかげで使用量の読み取り方が分かりました。自分の数字が画面に出たときは、思わず「おおっ」となりました。
+- **wassim-azi さん** — [agy-powerline](https://github.com/wassim-azi/agy-powerline/issues/328) に、Antigravity の `agy usage` の使い方をまとめてくださって、ありがとうございます。「そんな便利なものがあったのか！」と、うれしくなりました。
+- **gusto03 さん** — [agent-guild](https://github.com/oddessentials/agent-guild/issues/320) への報告、とても助かりました。Antigravity が返す使用量の中身を、ここまで細かく調べて書いてくださる方がいるなんて、頭が下がります。
+- **steipete さん** — [CodexBar](https://github.com/steipete/CodexBar) は、使用量を見えるようにする道具の大先輩です。説明まで丁寧に残してくださっていて、たくさん勉強させてもらいました。
 
-調べたことを惜しまず公開してくださる方がいたから、自分の欲しかった道具を形にできました。
+おかげさまで、欲しかった道具ができました。画面の端を見るたびに、ちょっとうれしくなっています。
 
 ## ライセンス
 
