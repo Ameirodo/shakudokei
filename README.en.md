@@ -94,13 +94,12 @@ Please use [Issues](../../issues). Before you attach a picture or a log, check t
 
 ## Acknowledgements
 
-These public sources helped me work out how to read the usage figures. Thank you to everyone who shared them.
+Shakudokei took shape with the help of what these people have shared. Thank you all.
 
-- [SakanaCode](https://github.com/SakanaAI/SakanaCode): where Sakana AI usage can be read
-- [agy-powerline](https://github.com/wassim-azi/agy-powerline/issues/328) and [agent-guild](https://github.com/oddessentials/agent-guild/issues/320): reports on the usage figures that Antigravity's `agy` returns
-- [CodexBar](https://github.com/steipete/CodexBar): notes on Antigravity and Sakana AI usage
-
-No code was taken from them, and none of them endorses or took part in this app.
+- **Sakana AI** — for publishing [SakanaCode](https://github.com/SakanaAI/SakanaCode), which showed how Sakana AI usage can be read.
+- **wassim-azi** — for writing up Antigravity's `agy usage` command in [agy-powerline](https://github.com/wassim-azi/agy-powerline/issues/328).
+- **gusto03** — for a detailed report in [agent-guild](https://github.com/oddessentials/agent-guild/issues/320) on the usage figures that Antigravity returns.
+- **steipete** — for the notes in [CodexBar](https://github.com/steipete/CodexBar) on how Antigravity and Sakana AI usage works.
 
 ## License
 

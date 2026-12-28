@@ -102,13 +102,12 @@ Antigravity と Sakana AI は、ほかのアプリから自動で読んでよい
 
 ## 謝辞
 
-使用量の読み取り方を調べるときに、次の公開情報を参考にしました。公開してくださった皆さん、ありがとうございます。
+尺時計は、次の方々が公開してくださったものに助けられて、形になりました。心から感謝します。
 
-- [SakanaCode](https://github.com/SakanaAI/SakanaCode): Sakana AI の使用量の取得先
-- [agy-powerline](https://github.com/wassim-azi/agy-powerline/issues/328) と [agent-guild](https://github.com/oddessentials/agent-guild/issues/320): Antigravity の `agy` が返す使用量の報告
-- [CodexBar](https://github.com/steipete/CodexBar): Antigravity と Sakana AI の使用量についての説明
-
-コードは取り込んでいません。どの方からも、承認や協力を受けたものではありません。
+- **Sakana AI** — [SakanaCode](https://github.com/SakanaAI/SakanaCode) を公開してくださったおかげで、Sakana AI の使用量の読み取り方が分かりました。
+- **wassim-azi さん** — [agy-powerline](https://github.com/wassim-azi/agy-powerline/issues/328) に、Antigravity の `agy usage` の使い方をまとめてくださいました。
+- **gusto03 さん** — [agent-guild](https://github.com/oddessentials/agent-guild/issues/320) に、Antigravity が返す使用量の中身を詳しく報告してくださいました。
+- **steipete さん** — [CodexBar](https://github.com/steipete/CodexBar) の説明から、Antigravity と Sakana AI の使用量のしくみを学びました。
 
 ## ライセンス
 
