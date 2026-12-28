@@ -94,12 +94,14 @@ Please use [Issues](../../issues). Before you attach a picture or a log, check t
 
 ## Acknowledgements
 
-Shakudokei took shape with the help of what these people have shared. Thank you all.
+I could make Shakudokei thanks to what these people have shared. Thank you so much.
 
-- **Sakana AI** — for publishing [SakanaCode](https://github.com/SakanaAI/SakanaCode), which showed how Sakana AI usage can be read.
-- **wassim-azi** — for writing up Antigravity's `agy usage` command in [agy-powerline](https://github.com/wassim-azi/agy-powerline/issues/328).
-- **gusto03** — for a detailed report in [agent-guild](https://github.com/oddessentials/agent-guild/issues/320) on the usage figures that Antigravity returns.
-- **steipete** — for the notes in [CodexBar](https://github.com/steipete/CodexBar) on how Antigravity and Sakana AI usage works.
+- **Sakana AI** — publishing [SakanaCode](https://github.com/SakanaAI/SakanaCode) was a huge help. It showed me how Sakana AI usage can be read.
+- **wassim-azi** — your write-up of Antigravity's `agy usage` command in [agy-powerline](https://github.com/wassim-azi/agy-powerline/issues/328) really helped me.
+- **gusto03** — I am grateful for your detailed report in [agent-guild](https://github.com/oddessentials/agent-guild/issues/320). It made clear how Antigravity returns its usage figures.
+- **steipete** — I was so glad to find the notes you keep in [CodexBar](https://github.com/steipete/CodexBar). They taught me how Antigravity and Sakana AI usage works.
+
+Because people like you share what you find out, I was able to build the tool I wanted.
 
 ## License
 
