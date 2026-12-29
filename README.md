@@ -28,7 +28,7 @@ AI サービスの利用上限まで、あとどれくらい使えるかを、�
 
 2026年12月27日時点の内容です。どれも最初はオフで、選んだものだけが動きます。
 
-## 使い始める
+## 使い方
 
 1. [python.org の Windows 用ページ](https://www.python.org/downloads/windows/)から、Python 3.14 か 3.15 の「Windows installer (64-bit)」を入れます。3.12 以降がもう入っていれば不要です。
 2. [Releases](../../releases/latest) から `Shakudokei-1.0.0.zip` をダウンロードし、右クリックして「すべて展開」を選びます。
@@ -41,7 +41,7 @@ AI サービスの利用上限まで、あとどれくらい使えるかを、�
 
 **PC と一緒に開きたいとき**：`Windows` + `R` を押して `shell:startup` と入力し、開いたフォルダーに `shakudokei.pyw` のショートカットを置きます。Shakudokei が自分で登録することはありません。
 
-## 読むもの、書くもの、通信
+## 外部通信について
 
 Shakudokei が自分で通信するのは、Sakana AI を自動にしたときだけです。相手は `https://api.sakana.ai/v1/usage` だけで、送るのは API キーと、Shakudokei の名前と版だけです。利用状況の送信も、更新の確認もしません。使用量を聞かれた Claude Code、Codex、`agy` は、それぞれ自分のサインインで Anthropic、OpenAI、Google と通信します。
 
