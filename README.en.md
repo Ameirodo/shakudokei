@@ -6,9 +6,9 @@ A slim Windows panel that keeps its own strip at the edge of the screen and show
 
 ![The panel, and the details shown when the mouse rests on a card (sample figures)](docs/panel-en.png)
 
-- The number in a ring is the **percentage used**. The white tick shows **how much of the period has passed**. The limit resets at the time below the ring.
+- The number in a ring is the **percentage used**. The white tick shows **how much of the period has passed**. Below the ring is when the limit resets: a time, or a weekday or date if that is a day or more away.
 - Rings are normally silver. Orange means you are using it fast or little is left, red means the limit is reached.
-- The panel reserves its own strip like the taskbar does, so it never covers your windows.
+- The panel reserves its own strip like the taskbar does, so windows that you maximize do not overlap with it.
 
 > An unofficial tool made by an individual. It is not affiliated with, endorsed or sponsored by Anthropic, OpenAI, Google or Sakana AI. Service names are trademarks of their owners. Free, with no warranty: please read the [disclaimer](#disclaimer) before you use it.
 
