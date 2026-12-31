@@ -116,7 +116,7 @@ Sakana AIのAPIキーそのものは、Sakana AIに残ります。不要な場�
 
 尺時計は、次の方々が公開してくださったものに助けられて、形になりました。心から感謝します。
 
-- **Sakana AI **が[SakanaCode](https://github.com/SakanaAI/SakanaCode)を公開してくださったおかげで、Sakana AIの使用量を読み取る方法がわかりました。
+- **Sakana AI**が[SakanaCode](https://github.com/SakanaAI/SakanaCode)を公開してくださったおかげで、Sakana AIの使用量を読み取る方法がわかりました。
 - **wassim-azi 氏**は、[agy-powerline](https://github.com/wassim-azi/agy-powerline/issues/328)に、Antigravityの`agy usage`の使い方をまとめてくださいました。
 - **gusto03 氏**は、[agent-guild](https://github.com/oddessentials/agent-guild/issues/320)に、Antigravityが返す使用量の内容を詳しく報告してくださいました。
 - **steipete 氏**が公開されている[CodexBar](https://github.com/steipete/CodexBar)の説明から、AntigravityとSakana AIの使用量のしくみを学びました。
